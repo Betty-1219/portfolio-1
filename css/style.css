@@ -98,12 +98,20 @@ mark {
 
 /* ---------- Contact Background ---------- */
 
+/* ---------- Contact Background ---------- */
+
 #contact {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
-     url("../images/contact-bg.jpg");
+    min-height: 300px;
+    background-color: #e8eef6;
+    background-image: linear-gradient(
+        rgba(232, 238, 246, 0.85),
+        rgba(232, 238, 246, 0.85)
+    ), url("../images/contact-bg.jpg");
+
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+    padding: 2rem;
 }
 nav a {
     font-weight: 600;
