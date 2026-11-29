@@ -37,12 +37,13 @@
 
         <p>This is my portfolio website.</p>
 
-        <p>
-            Software Engineering Student at AASTU |
-            Full-Stack Development |
-            Artificial Intelligence & Machine Learning
-        </p>
-        <button type="button"
+        <p class="tagline">
+    Software Engineering Student at AASTU |
+    Full-Stack Development |
+    Artificial Intelligence & Machine Learning
+</p>
+
+<button type="button" class="btn"
     onclick="document.getElementById('hireDialog').showModal()">
     Hire me
 </button>
@@ -377,7 +378,7 @@
 
             <h2>Projects</h2>
 
-            <article>
+           <article class="card">
 
                 <h3>DishDecide – Ethiopian Meal Picker</h3>
 
@@ -416,7 +417,7 @@
 
             </article>
 
-            <article>
+            <article  class="card">
 
                 <h3>Fikr Sign</h3>
 
@@ -434,7 +435,7 @@
 
             </article>
 
-            <article>
+            <article class="card">
 
                 <h3>Adaptive Traffic Signal Management System</h3>
 
@@ -457,17 +458,14 @@
                 <a href="projects.html">See all my projects →</a>
             </p>
 
-        </section>
-
-    
-      
+        </section>  
 <section id="education">
     <h2>Education</h2>
 
     <h3>Bachelor of Science in Software Engineering</h3>
 
     <p>
-         <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>,
+    <abbr title="Addis Ababa Science and Technology University">AASTU</abbr>,
         <time datetime="2024-10">October 2024</time> – present
     </p>
 
@@ -565,7 +563,7 @@
 
         </section>
 
-      
+
         <section id="contact">
 
             <h2>Contact</h2>
@@ -602,8 +600,7 @@
 </p>
 
             <p>
-                <a href="./files/cv.pdf"
-                   download="Betelhem-Nurlachew-CV.pdf">
+                <a href="./files/cv.pdf"  download="Betelhem-Nurlachew-CV.pdf">
                     Download My CV
                 </a>
             </p>
@@ -611,15 +608,14 @@
             <h3>Connect with me</h3>
 
             <img src="images/connect-banner.png"
-                 usemap="#connectmap"
-                 alt="Connect banner: GitHub, LinkedIn, Email"
-                 width="600"
-                 height="200">
-                 <h3>Where I study</h3>
+                usemap="#connectmap" alt="Connect banner: GitHub, LinkedIn, Email"
+    width="600"
+            height="200">
+                <h3>Where I study</h3>
 
 <h3>Where I study</h3>
 
-  <iframe
+<iframe
         src="https://maps.google.com/maps?q=8.88676,38.8092292&z=17&output=embed"
         width="600"
         height="300"
@@ -629,10 +625,9 @@
 
             <map name="connectmap">
 
-                <area shape="rect"
-                      coords="20,40,180,160"
-                      href="https://github.com/Betty-1219"
-                      alt="GitHub"
+                <area shape="rect" coords="20,40,180,160"
+                 href="https://github.com/Betty-1219"
+                  alt="GitHub"
                       title="Visit my GitHub">
 
                 <area shape="circle"
@@ -819,13 +814,14 @@
 
                     <br><br>
 
-                    <button type="submit">Send Message</button>
+                    <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn btn-secondary">Clear</button>
 
                 </fieldset>
 
             </form>
 
-          
+        
             <h3>Password Input Practice</h3>
 
             <label for="test-password">

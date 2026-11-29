@@ -1,8 +1,13 @@
+
 /* ==========================================
    Portfolio stylesheet — Betelhem Nurlachew
    ========================================== */
 
 /* ---------- Base ---------- */
+
+html {
+    font-size: 16px;
+}
 
 body {
     background-color: #f4f6f9;
@@ -11,43 +16,33 @@ body {
     font-size: 1rem;
     line-height: 1.6;
 }
-html {
-    font-size: 16px;
+
+/* ---------- Headings ---------- */
+
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 600;
 }
+
 h1 {
     font-size: 2.5rem;
-}
-
-h2 {
-    font-size: 1.8rem;
-}
-
-h3 {
-    font-size: 1.2rem;
-}
-
-h1 {
     color: #1f5fa8;
-}
-h2 {
-    color: rgb(31, 95, 168);
-}
-
-h3 {
-    color: hsl(212, 69%, 39%);
-}
-/* ---------- Part D: Text Properties ---------- */
-
-h1 {
     text-align: center;
     font-weight: 700;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 
 h2 {
+    font-size: 1.8rem;
+    color: rgb(31, 95, 168);
     text-transform: uppercase;
     letter-spacing: 2px;
     font-weight: 600;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: hsl(212, 69%, 39%);
 }
 
 a {
@@ -66,4 +61,52 @@ code, pre {
 
 mark {
     background-color: rgba(245, 166, 35, 0.35);
+}
+
+/* ---------- Components ---------- */
+
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5a6b7d;
+    letter-spacing: 1px;
+}
+
+.btn {
+    background-color: #1f5fa8;
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #5a6b7d;
+}
+
+.card {
+    background-color: white;
+}
+/* ---------- Contact Section ---------- */
+
+#contact {
+    background-color: #e8eef6;
+}
+nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.card > p {
+    color: #5a6b7d;
+}
+
+h2 + p {
+    font-size: 1.1rem;
+}
+
+legend ~ label {
+    font-weight: 600;
 }
