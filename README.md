@@ -100,11 +100,15 @@ Portfolio/
 │
 ├── index.html
 ├── projects.html
+├── thankyou.html
 ├── README.md
 │
 ├── images/
 │   ├── favicon.png
 │   ├── profile.png
+│   ├── pattern.png
+│   ├── contact-bg.png
+│   ├── Dishdecide.png
 │   ├── adaptive-traffic.png
 │   └── connect-banner.png
 │
@@ -117,14 +121,14 @@ Portfolio/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Betty-1219/portfolio-1.git
    ```
 
 2. Open the project folder in Visual Studio Code.
 
 3. Open `index.html`.
 
-4. Run the website using the Live Server extension or open the HTML file directly in your browser.
+4. Run the website using the Live Server extension.
 
 ## Contact Me
 
