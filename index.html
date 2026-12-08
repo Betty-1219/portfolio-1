@@ -179,7 +179,10 @@
         <section id="skills">
 
             <h2>Skills</h2>
-
+            <div class="skills-grid">
+        <!-- Block 1: Skills List -->
+        <div>
+            <h3>My Skills</h3>
             <ul>
 
                 <li>Programming Languages
@@ -238,217 +241,201 @@
                 </li>
 
             </ul>
+            </div>
                         
-<h3>Skill Levels</h3>
+<div>
+    <h3>Skill Levels</h3>
 
-<div class="skill-levels">
+    <div class="skill-levels">
+        <p class="skill-row">
+            <strong>HTML</strong>
+            <meter value="85" min="0" max="100"></meter>
+            85%
+        </p>
 
-    <p class="skill-row">
-        HTML
-        <meter min="0" max="100" value="85"></meter>
-        85%
-    </p>
+        <p class="skill-row">
+            <strong>CSS</strong>
+            <meter value="80" min="0" max="100"></meter>
+            80%
+        </p>
 
-    <p class="skill-row">
-        CSS
-        <meter min="0" max="100" value="80"></meter>
-        80%
-    </p>
+        <p class="skill-row">
+            <strong>JavaScript</strong>
+            <meter value="60" min="0" max="100"></meter>
+            60%
+        </p>
 
-    <p class="skill-row">
-        JavaScript
-        <meter min="0" max="100" value="60"></meter>
-        60%
-    </p>
+        <p class="skill-row">
+            <strong>Python</strong>
+            <meter value="75" min="0" max="100"></meter>
+            75%
+        </p>
 
-    <p class="skill-row">
-        Python
-        <meter min="0" max="100" value="75"></meter>
-        75%
-    </p>
+        <p class="skill-row">
+            <strong>C++</strong>
+            <meter value="85" min="0" max="100"></meter>
+            85%
+        </p>
 
-    <p class="skill-row">
-        C++
-        <meter min="0" max="100" value="85"></meter>
-        85%
-    </p>
+        <p class="skill-row">
+            <strong>TypeScript</strong>
+            <meter value="70" min="0" max="100"></meter>
+            70%
+        </p>
 
-    <p class="skill-row">
-        TypeScript
-        <meter min="0" max="100" value="70"></meter>
-        70%
-    </p>
+        <p class="skill-row">
+            <strong>AI / ML</strong>
+            <meter value="55" min="0" max="100"></meter>
+            55%
+        </p>
+    </div>
 
-    <p class="skill-row">
-        AI / ML
-        <meter min="0" max="100" value="55"></meter>
-        55%
-    </p>
-
-    <p class="skill-row">
-        Java
-        <meter min="0" max="100" value="60"></meter>
-        60%
-    </p>
-
+    <h3>My Skills Bar Chart</h3>
+    <canvas id="skillsChart" width="300" height="150">
+        Your skills bar chart
+    </canvas>
 </div>
+<div>
 
-<h3>My Skills Bar Chart</h3>
+    <h3>Technologies and Tools Used</h3>
 
-<canvas id="skillsChart" width="300" height="150">
-    Your skills bar chart
-</canvas> 
-            <h3>My Learning Roadmap</h3>
+    <dl>
+        <dt><strong>Figma</strong></dt>
+        <dd>Used to design mobile app interfaces, layouts, prototypes, and navigation flows.</dd>
 
-            <ol>
-                <li>HTML structure and content</li>
-                <li>CSS layout and design</li>
-                <li>JavaScript and the DOM</li>
-                <li>PHP and databases</li>
-                <li>Deploy my portfolio online</li>
-            </ol>
+        <dt><strong>Flutter</strong></dt>
+        <dd>Used to build cross-platform mobile applications.</dd>
 
-            <h3>Technologies and Tools Used</h3>
+        <dt><strong>Dart</strong></dt>
+        <dd>Used as the programming language for Flutter.</dd>
 
-            <ul>
+        <dt><strong>Python</strong></dt>
+        <dd>Used for developing and testing AI and machine learning components.</dd>
 
-                <li><strong>Figma:</strong>
-                    Used to design mobile app interfaces, layouts,
-                    prototypes, and navigation flows.
-                </li>
+        <dt><strong>OpenCV</strong></dt>
+        <dd>Used for image and video processing.</dd>
 
-                <li><strong>Flutter:</strong>
-                    Used to build cross-platform mobile applications.
-                </li>
+        <dt><strong>MediaPipe</strong></dt>
+        <dd>Used to detect and track hand landmarks for sign recognition.</dd>
 
-                <li><strong>Dart:</strong>
-                    Used as the programming language for Flutter.
-                </li>
+        <dt><strong>TensorFlow</strong></dt>
+        <dd>Used to train or run machine learning models.</dd>
 
-                <li><strong>Python:</strong>
-                    Used for developing and testing AI and machine learning components.
-                </li>
+        <dt><strong>Firebase</strong></dt>
+        <dd>Can be used for authentication and cloud data storage.</dd>
 
-                <li><strong>OpenCV:</strong>
-                    Used for image and video processing.
-                </li>
+        <dt><strong>Git</strong></dt>
+        <dd>Used to track changes in source code.</dd>
 
-                <li><strong>MediaPipe:</strong>
-                    Used to detect and track hand landmarks for sign recognition.
-                </li>
+        <dt><strong>GitHub</strong></dt>
+        <dd>Used to host repositories and collaborate with team members.</dd>
 
-                <li><strong>TensorFlow:</strong>
-                    Used to train or run machine learning models.
-                </li>
+        <dt><strong>Visual Studio Code</strong></dt>
+        <dd>Used to write and manage application code.</dd>
+    </dl>
+</div>
+</section>
 
-                <li><strong>Firebase:</strong>
-                    Can be used for authentication and cloud data storage.
-                </li>
+        
+<section id="projects">
 
-                <li><strong>Git:</strong>
-                    Used to track changes in source code.
-                </li>
+    <h2>Projects</h2>
 
-                <li><strong>GitHub:</strong>
-                    Used to host repositories and collaborate with team members.
-                </li>
+    <!-- Lab 24: Project Grid -->
+    <div class="project-grid">
 
-                <li><strong>Visual Studio Code:</strong>
-                    Used to write and manage application code.
-                </li>
-
-            </ul>
-
-        </section>
-
-        <section id="projects">
-
-            <h2>Projects</h2>
-
+        <!-- Project 1: DishDecide -->
         <article class="card">
 
-                <h3>
-    DishDecide – Ethiopian Meal Picker
-    <span class="badge">New</span>
-</h3>
-
-                <p>
-    DishDecide is an Ethiopian meal picker that helps users
-    choose meals based on fasting or non-fasting preferences,
-    meal categories, and whether they are eating alone or
-    with others. It also provides budget tracking, automatically
-    deducts meal costs after eating, saves favorite meals,
-    and allows users to customize their avatars.
-</p>
-
-                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
-
-                <img src="images/dishdecide.png"
-                    alt="Screenshot of the DishDecide Ethiopian Meal Picker website"
-                    title="DishDecide – Ethiopian Meal Picker"
-                    width="400"
-                    height="250">
-                    <h4>Watch My Project Demonstration</h4>
-
-<video controls width="500" poster="images/dishdecide.png">
-
-    <source src="media/dishdecide-demo.mp4" type="video/mp4">
-
-    <track
-        src="media/project-demo.vtt"
-        kind="captions"
-        srclang="en"
-        label="English"
-        default>
-
-    Your browser does not support HTML video.
-
-</video>
-
-            </article>
-
-            <article  class="card">
-
-                <h3>Fikr Sign</h3>
-
-                <p>
-                    A mobile application designed to support communication
-                    between deaf and hearing people through Ethiopian Sign
-                    Language. I contributed to UI/UX design, API integration,
-                    and AWS deployment setup.
-                </p>
-
-                <p>
-                    <strong>Technologies:</strong>
-                    Flutter, Dart, Python, FastAPI, AWS
-                </p>
-
-            </article>
-
-            <article class="card">
-
-                <h3>Adaptive Traffic Signal Management System</h3>
-
-                <img src="images/adaptive-traffic.png"
-                    alt="Screenshot of the Adaptive Traffic Signal Management System"
-                title="Adaptive Traffic Signal Management System"
-                    width="400"
-                    height="250">
-
-                <p>
-                    A C++ project designed to manage traffic signals
-                    based on traffic conditions and prioritize emergency vehicles.
-                </p>
-
-                <p><strong>Technologies:</strong> C++, SQLite</p>
-
-            </article>
+            <h3>
+                DishDecide – Ethiopian Meal Picker
+                <span class="badge">New</span>
+            </h3>
 
             <p>
-                <a href="projects.html">See all my projects →</a>
+                DishDecide is an Ethiopian meal picker that helps users
+                choose meals based on fasting or non-fasting preferences,
+                meal categories, and whether they are eating alone or
+                with others. It also provides budget tracking, automatically
+                deducts meal costs after eating, saves favorite meals,
+                and allows users to customize their avatars.
             </p>
 
-        </section>  
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+            <img src="images/dishdecide.png"
+                alt="Screenshot of the DishDecide Ethiopian Meal Picker website"
+                title="DishDecide – Ethiopian Meal Picker"
+                width="400"
+                height="250">
+
+            <h4>Watch My Project Demonstration</h4>
+
+            <video controls width="500" poster="images/dishdecide.png">
+
+                <source src="media/dishdecide-demo.mp4" type="video/mp4">
+
+                <track
+                    src="media/project-demo.vtt"
+                    kind="captions"
+                    srclang="en"
+                    label="English"
+                    default>
+
+                Your browser does not support HTML video.
+
+            </video>
+
+        </article>
+
+        <!-- Project 2: Fikr Sign -->
+        <article class="card">
+
+            <h3>Fikr Sign</h3>
+
+            <p>
+                A mobile application designed to support communication
+                between deaf and hearing people through Ethiopian Sign
+                Language. I contributed to UI/UX design, API integration,
+                and AWS deployment setup.
+            </p>
+
+            <p>
+                <strong>Technologies:</strong>
+                Flutter, Dart, Python, FastAPI, AWS
+            </p>
+
+        </article>
+
+        <!-- Project 3: Adaptive Traffic Signal -->
+        <article class="card">
+
+            <h3>Adaptive Traffic Signal Management System</h3>
+
+            <img src="images/adaptive-traffic.png"
+                alt="Screenshot of the Adaptive Traffic Signal Management System"
+                title="Adaptive Traffic Signal Management System"
+                width="400"
+                height="250">
+
+            <p>
+                A C++ project designed to manage traffic signals
+                based on traffic conditions and prioritize emergency vehicles.
+            </p>
+
+            <p><strong>Technologies:</strong> C++, SQLite</p>
+
+        </article>
+
+    </div>
+
+    <!-- Keep the link outside the grid -->
+    <p>
+        <a href="projects.html">See all my projects →</a>
+    </p>
+
+</section>
+
 <section id="education">
     <h2>Education</h2>
 

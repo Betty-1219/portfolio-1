@@ -549,4 +549,33 @@ footer p {
     gap: 1rem;
     flex-wrap: wrap;
 }
+/* ---------- Lab 24: Grid ---------- */
 
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-grid .card {
+    margin: 0;
+}
+/* Lab 24: Skills Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
+
+/* Tools I Use Grid */
+.skills-grid dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 1rem;
+    text-align: left;
+}
+
+.skills-grid dd {
+    margin-left: 0;
+}
