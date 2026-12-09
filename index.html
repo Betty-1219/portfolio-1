@@ -14,17 +14,18 @@
     <title>Betelhem Nurlachew | Portfolio</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    
-    <link rel="icon" type="image/png" href="./images/favicon.png">
+    <link rel="icon" type="image/jpeg" href="./images/favicon.jpg">
     
 </head>
 
 <body>
 
 <header id="top">
-        <canvas id="logo" width="120" height="120">
-        Betelhem Nurlachew logo
-    </canvas>
+    <img src="images/logo.png"
+    alt="BN technology logo of Betelhem Nurlachew"
+    id="logo"
+    width="120"
+    height="107">
         <img src="images/profile.png"
         alt="Portrait of Betelhem Nurlachew"
         title="Betelhem Nurlachew"
@@ -592,8 +593,6 @@
 
     </div>
 
-</section>
-
             <h3>Connect with me</h3>
 
             <img src="images/connect-banner.png"
@@ -836,51 +835,59 @@
 
 <script>
 
-const canvas = document.getElementById('logo');
-const ctx = canvas.getContext('2d');
+const logo = document.getElementById('logo');
 
-ctx.fillStyle = "#1f5fa8";
-ctx.fillRect(0, 0, 120, 120);
+/* The header logo is an <img>, so there is nothing to draw here.
+   This block only runs if the logo element is a genuine <canvas>. */
+if (logo && logo.tagName === 'CANVAS') {
+    const ctx = logo.getContext('2d');
 
-ctx.beginPath();
-ctx.arc(60, 60, 45, 0, 2 * Math.PI);
-ctx.fillStyle = "white";
-ctx.fill();
+    ctx.fillStyle = "#1f5fa8";
+    ctx.fillRect(0, 0, 120, 120);
 
-ctx.fillStyle = "#1f5fa8";
-ctx.font = "bold 36px Arial";
-ctx.textAlign = "center";
-ctx.textBaseline = "middle";
-ctx.fillText("BN", 60, 62);
+    ctx.beginPath();
+    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+    ctx.fillStyle = "white";
+    ctx.fill();
+
+    ctx.fillStyle = "#1f5fa8";
+    ctx.font = "bold 36px Arial";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("BN", 60, 62);
+}
 
 
 const chart = document.getElementById('skillsChart');
-const chartCtx = chart.getContext('2d');
 
-const skills = [
-    { name: 'HTML', value: 85 },
-    { name: 'CSS', value: 80 },
-    { name: 'JS', value: 60 },
-    { name: 'Python', value: 55 },
-    { name: 'C++', value: 45 },
-    { name: 'TS', value: 30 },
-    { name: 'AI/ML', value: 25 },
-    { name: 'Java', value: 40 }
-];
+if (chart) {
+    const chartCtx = chart.getContext('2d');
 
-skills.forEach((skill, index) => {
-    const barHeight = skill.value * 1.2;
-    const x = 8 + index * 36;
-    const y = 130 - barHeight;
+    const skills = [
+        { name: 'HTML', value: 85 },
+        { name: 'CSS', value: 80 },
+        { name: 'JS', value: 60 },
+        { name: 'Python', value: 55 },
+        { name: 'C++', value: 45 },
+        { name: 'TS', value: 30 },
+        { name: 'AI/ML', value: 25 },
+        { name: 'Java', value: 40 }
+    ];
 
-    chartCtx.fillStyle = "#2563EB";
-    chartCtx.fillRect(x, y, 24, barHeight);
+    skills.forEach((skill, index) => {
+        const barHeight = skill.value * 1.2;
+        const x = 8 + index * 36;
+        const y = 130 - barHeight;
 
-    chartCtx.fillStyle = "#0F172A";
-    chartCtx.font = "10px Arial";
-    chartCtx.textAlign = "center";
-    chartCtx.fillText(skill.name, x + 12, 145);
-});
+        chartCtx.fillStyle = "#2563EB";
+        chartCtx.fillRect(x, y, 24, barHeight);
+
+        chartCtx.fillStyle = "#0F172A";
+        chartCtx.font = "10px Arial";
+        chartCtx.textAlign = "center";
+        chartCtx.fillText(skill.name, x + 12, 145);
+    });
+}
 </script>
 <a href="#top" class="back-to-top">↑ Top</a>
 </body>

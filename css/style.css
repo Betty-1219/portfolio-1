@@ -17,7 +17,7 @@ Portfolio stylesheet — Betelhem Nurlachew
     --surface: white;
     --border: #d5dde8;
 
-    --overlay: rgba(255, 255, 255, 0.88);
+    --overlay: rgba(255, 255, 255, 0.78);
     --glow: #fff3dc;
 
     --space: 1rem;
@@ -490,18 +490,20 @@ a.back-to-top {
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
 }
-/* ---------- Lab 22: Centring with Position ---------- */
+/* ---------- Thank You page: responsive centring ---------- */
 
+/* Flex centring keeps the card in normal flow, so it cannot overlap
+   the header or footer on small phones and landscape screens. */
 .thanks-page {
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     min-height: 60vh;
+    padding: 2rem 0;
 }
 
 .thanks-box {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
     width: 90%;
     max-width: 420px;
     padding: 2rem;
@@ -527,6 +529,23 @@ header {
 #logo,
 header img {
     margin: 0;
+}
+
+/* BN technology logo
+   The logo is a transparent graphic with a 1327 x 1186 ratio.
+   Keep its natural shape, let it scale down on small screens, and
+   do not inherit the round white border used by the profile photo. */
+#logo {
+    display: block;
+    width: clamp(80px, 10vw, 120px);
+    height: auto;
+    max-width: 100%;
+    aspect-ratio: 1327 / 1186;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+    background-color: transparent;
+    flex: 0 1 auto;
 }
 
 .hero-text,
@@ -775,6 +794,11 @@ textarea {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    /* Fixed backgrounds behave badly on tablets and phones. */
+    #contact {
+        background-attachment: scroll;
+    }
+
 }
 
 
@@ -835,7 +859,7 @@ textarea {
         --bg: #0f1722;
         --surface: #1b2635;
         --border: #2c3a4d;
-        --overlay: rgba(15, 23, 34, 0.9);
+        --overlay: rgba(15, 23, 34, 0.86);
         --glow: #3a2e17;
 
     }
@@ -855,4 +879,155 @@ textarea {
         min-height: 44px;
     }
 
+}
+
+/* ==================================================
+   Lab 27: Transitions and Animations
+   ================================================== */
+
+
+/* ---------- Part A: Transitions ---------- */
+
+/* 1. Smooth hover colors */
+
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+.card img {
+    transition: opacity 0.3s ease;
+}
+
+
+/* 2. Make project cards lift on hover */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+}
+
+/* ==================================================
+   Lab 27: Transitions and Animations
+   ================================================== */
+
+
+/* ---------- Part A: Transitions ---------- */
+
+/* 1. Smooth hover colors */
+
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+.card img {
+    transition: opacity 0.3s ease;
+}
+
+
+/* 2. Make project cards lift on hover */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (hover: hover) {
+
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+}
+
+
+/* ---------- Lab 27: Part B - Animations ---------- */
+
+/* 4. Fade header text in from below */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text {
+    animation: fadeUp 0.8s ease-out 0.2s both;
+}
+
+/* 5. Spin the logo once */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#logo {
+    animation: spin 1s ease-out;
+}
+
+/* 6. Make the badge pulse forever */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.badge {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* ---------- Lab 27: Bounce Animation ---------- */
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+#back-to-top {
+    animation: bounce 1s ease-in-out infinite alternate;
+}
+
+/* ---------- Lab 27: Part C - Reduced Motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
 }
