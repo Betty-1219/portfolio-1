@@ -21,6 +21,7 @@ Portfolio stylesheet — Betelhem Nurlachew
     --glow: #fff3dc;
 
     --space: 1rem;
+    --radius: 0.5rem;
 }
 * {
     box-sizing: border-box;
@@ -101,6 +102,8 @@ mark {
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    border-radius: var(--radius);
+
 }
 
 .btn-secondary {
@@ -138,6 +141,7 @@ nav a {
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent);
     overflow: auto;
+    border-radius: var(--radius);
 }
 
 h2 + p {
@@ -504,6 +508,8 @@ a.back-to-top {
     background-color: var(--surface);
     border: 1px solid var(--border);
     text-align: center;
+    border-radius: var(--radius);
+
 }
 
 /* ---------- Lab 23: Flexbox ---------- */
@@ -564,6 +570,8 @@ footer p {
     padding: 0.4rem 0.8rem;
     background-color: var(--surface);
     border: 1px solid var(--border);
+    border-radius: var(--radius);
+
 }
 .skill-row {
     display: flex;
@@ -600,4 +608,251 @@ footer p {
 
 .skills-grid dd {
     margin-left: 0;
+}
+/* ---------- Lab 26: Responsive Design ---------- */
+
+@media screen and (max-width: 600px) {
+
+    /* General mobile layout */
+    main {
+        width: 100%;
+        padding: 0 0.75rem;
+    }
+
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    /* Smaller headings */
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+        letter-spacing: 1px;
+    }
+
+    /* Header */
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.5rem 0.75rem;
+    }
+
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    /* Navigation */
+    body > nav {
+        gap: 0.25rem;
+    }
+
+    nav a {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.6rem;
+        margin: 0.15rem;
+    }
+
+    /* Skills: change two columns into one */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+
+    .skills-grid dl {
+        grid-template-columns: 1fr;
+    }
+
+    /* Academic record table */
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    /* Contact links */
+    .contact-links {
+        flex-direction: column;
+        align-items: flex-start;
+        max-width: 100%;
+    }
+
+    .contact-links p {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    #contact {
+        padding: 1rem;
+        background-attachment: scroll;
+    }
+
+    #contact h2 {
+        overflow-wrap: anywhere;
+    }
+
+    /* Images and embedded content */
+    img,
+    video,
+    iframe,
+    svg {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Project cards */
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    footer {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    /* Back-to-top button */
+    a.back-to-top {
+        right: 0.75rem;
+        bottom: 0.75rem;
+    }
+}
+/* ---------- Tablet Layout ---------- */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 0 1rem;
+    }
+
+    .skills-grid {
+        column-gap: 1rem;
+    }
+}
+
+
+/* ==================================================
+   Lab 26: Responsive Design
+   ================================================== */
+
+
+/* ---------- Part B: Fix sideways scrolling ---------- */
+
+img {
+    max-width: 100%; /* never wider than its container */
+    height: auto;
+}
+
+fieldset {
+    min-width: 0; /* fieldsets refuse to shrink by default */
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto; /* the table scrolls inside its own box */
+}
+
+
+/* ---------- Part C: Tablet breakpoint ---------- */
+
+@media (max-width: 900px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ---------- Part C: Phone breakpoint ---------- */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    nav a {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+}
+
+/* ---------- Lab 26: Part D - Dark Mode ---------- */
+
+@media (prefers-color-scheme: dark) {
+
+    :root {
+
+        --primary: #6ea8ff; /* lighter blue reads better on dark */
+        --text: #e4e9f0;
+        --muted: #a9b6c6;
+        --bg: #0f1722;
+        --surface: #1b2635;
+        --border: #2c3a4d;
+        --overlay: rgba(15, 23, 34, 0.9);
+        --glow: #3a2e17;
+
+    }
+
+    mark {
+        color: var(--text);
+    }
+
+}
+
+/* ---------- Lab 26: Touchscreen support ---------- */
+
+@media (pointer: coarse) {
+
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
+
 }
